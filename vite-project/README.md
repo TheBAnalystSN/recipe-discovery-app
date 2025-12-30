@@ -23,3 +23,8 @@ This is a React single-page application that allows users to browse recipes by c
 ```bash
 npm install
 npm run dev
+
+API
+
+Data is provided by TheMealDB:
+https://www.themealdb.com/api.php
