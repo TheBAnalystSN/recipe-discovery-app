@@ -5,17 +5,17 @@ body {
 
 nav {
   padding: 10px;
-  background-color: #df1818;
+  background-color: #990892;
 }
 
 nav a {
   margin-right: 10px;
   text-decoration: none;
-  color: black;
+  color: rgb(143, 173, 156);
 }
 
 .card {
-  border: 1px solid #ddd;
+  border: 1px solid #c8dd0b;
   padding: 10px;
   margin: 10px;
 }
