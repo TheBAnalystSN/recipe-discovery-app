@@ -8,6 +8,7 @@ function Home() {
 
   if (loading) return <p>Loading...</p>;
   if (error) return <p>{error}</p>;
+  if (!data) return null;
 
   return (
     <div>

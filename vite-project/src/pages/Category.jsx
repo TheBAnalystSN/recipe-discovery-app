@@ -9,7 +9,8 @@ function Category() {
   );
 
   if (loading) return <p>Loading...</p>;
-
+  if (!data) return null;
+  
   return (
     <div>
       {data.meals.map((meal) => (

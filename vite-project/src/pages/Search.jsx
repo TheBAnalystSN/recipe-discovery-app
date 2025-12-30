@@ -11,7 +11,7 @@ function Search() {
   );
 
   if (loading) return <p>Loading...</p>;
-  if (!data.meals) return <p>No results found.</p>;
+  if (!data || !data.meals) return <p>No results found.</p>;
 
   return (
     <div>
